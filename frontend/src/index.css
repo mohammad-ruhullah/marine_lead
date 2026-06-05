@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-marine-dark: #020617; /* slate-950 */
+  --color-marine-card: #0f172a; /* slate-900 */
+  --color-marine-border: #1e293b; /* slate-800 */
+  --color-marine-blue: #2563eb; /* blue-600 */
+  --color-marine-light: #38bdf8; /* sky-400 */
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-200 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom scrollbar for that Command Center feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-800 rounded-full hover:bg-slate-700 transition-colors;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
